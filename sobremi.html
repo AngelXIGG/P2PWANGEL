@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Dinámico</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Estilos Personalizados -->
+  <style>
+    .portfolio-item {
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .portfolio-item:hover {
+      transform: scale(1.05);
+    }
+
+    .modal-content {
+      background-color: #f8f9fa;
+    }
+
+    .about-img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 50%;
+      border: 5px solid #007bff;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .about-text {
+      line-height: 1.8;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Barra de navegación -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Mi Portafolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="sobremi.html">Sobre mí</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="proyectos.html">Proyectos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Jumbotron -->
+  <div class="jumbotron jumbotron-fluid text-center bg-primary text-white">
+    <div class="container">
+      <h1 class="display-4">Bienvenido a mi Portafolio</h1>
+      <p class="lead">Aquí podrás ver algunos de mis proyectos más recientes.</p>
+    </div>
+  </div>
+
+  <!-- Sección Sobre mí -->
+  <div class="container mt-5" id="sobre-mi">
+    <h2 class="text-center mb-4">Sobre mí</h2>
+    <div class="row">
+      <div class="col-md-4 text-center">
+        <!-- Imagen sobre mí -->
+        <img src="https://via.placeholder.com/250" alt="Mi foto" class="about-img mb-3">
+      </div>
+      <div class="col-md-8">
+        <!-- Texto sobre mí -->
+        <p class="about-text">
+          ¡Hola! Soy Angel De La Hoz, un apasionado de la tecnología y el desarrollo web. Desde joven me interesé en aprender
+          a crear cosas con la web, y ahora estoy dedicando mi tiempo a perfeccionar mis habilidades como desarrollador.
+          Mi enfoque principal es crear sitios web funcionales y visualmente atractivos que ofrezcan una excelente
+          experiencia al usuario.
+        </p>
+        <p class="about-text">
+          Me especializo en tecnologías como HTML, CSS, JavaScript y frameworks como Bootstrap. Además, siempre estoy
+          aprendiendo nuevas herramientas y tendencias para estar al día en la industria. Fuera del desarrollo web, me
+          encanta la música, los videojuegos y pasar tiempo con mis amigos.
+        </p>
+        <h4>Habilidades:</h4>
+        <ul>
+          <li>HTML5 & CSS3</li>
+          <li>JavaScript (ES6+)</li>
+          <li>React.js</li>
+          <li>Node.js</li>
+          <li>Bootstrap & Tailwind CSS</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sección de Proyectos -->
+  <div class="container mt-5">
+    <h2 class="text-center mb-4">Mis Proyectos</h2>
+    <div class="row">
+      <!-- Proyecto 1 -->
+      <div class="col-md-4 mb-4">
+        <div class="card portfolio-item" data-bs-toggle="modal" data-bs-target="#projectModal1">
+          <img src="https://via.placeholder.com/350x200" class="card-img-top" alt="Proyecto 1">
+          <div class="card-body">
+            <h5 class="card-title">Proyecto 1</h5>
+            <p class="card-text">Una descripción corta de mi primer proyecto.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Proyecto 2 -->
+      <div class="col-md-4 mb-4">
+        <div class="card portfolio-item" data-bs-toggle="modal" data-bs-target="#projectModal2">
+          <img src="https://via.placeholder.com/350x200" class="card-img-top" alt="Proyecto 2">
+          <div class="card-body">
+            <h5 class="card-title">Proyecto 2</h5>
+            <p class="card-text">Una descripción corta de mi segundo proyecto.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Proyecto 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="card portfolio-item" data-bs-toggle="modal" data-bs-target="#projectModal3">
+          <img src="https://via.placeholder.com/350x200" class="card-img-top" alt="Proyecto 3">
+          <div class="card-body">
+            <h5 class="card-title">Proyecto 3</h5>
+            <p class="card-text">Una descripción corta de mi tercer proyecto.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Proyecto 1 -->
+  <div class="modal fade" id="projectModal1" tabindex="-1" aria-labelledby="projectModal1Label" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="projectModal1Label">Proyecto 1</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Detalles del Proyecto 1. Aquí puedes agregar más información sobre tu proyecto.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Proyecto 2 -->
+  <div class="modal fade" id="projectModal2" tabindex="-1" aria-labelledby="projectModal2Label" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="projectModal2Label">Proyecto 2</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Detalles del Proyecto 2. Aquí puedes agregar más información sobre tu proyecto.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Proyecto 3 -->
+  <div class="modal fade" id="projectModal3" tabindex="-1" aria-labelledby="projectModal3Label" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="projectModal3Label">Proyecto 3</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Detalles del Proyecto 3. Aquí puedes agregar más información sobre tu proyecto.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p>&copy; 2026 Mi Portafolio. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Bootstrap JS & Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
